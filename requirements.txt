@@ -1,0 +1,6 @@
+pipecat-ai==1.18.0
+fastapi==0.128.0
+uvicorn==0.40.0
+httpx==0.28.1
+websockets==15.0.1
+python-dotenv==1.2.1

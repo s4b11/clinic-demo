@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinic Voice Lab</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Clinic Voice Lab</h1>
+</header>
+<main>
+  <section class="card controls" aria-label="Session settings">
+    <button id="session" class="primary">Start session</button>
+    <button id="mic" disabled>Enable microphone</button>
+    <span id="state" class="badge" role="status">Ready</span>
+    <span id="reply-language" class="badge" role="status">Reply language · Auto</span>
+  </section>
+  <div class="grid">
+    <section class="card conversation" tabindex="0" aria-labelledby="conversation-title">
+      <h2 id="conversation-title">Conversation</h2>
+      <p class="guide">Try an appointment, then say “hmm” while the agent speaks or interrupt with a different day.</p>
+      <div class="samples">
+        <button id="book" disabled>Ask for a slot</button>
+        <button id="ack" disabled>Hmm</button>
+        <button id="correct" disabled>Interrupt &amp; correct</button>
+        <button id="confirm" disabled>Confirm</button>
+        <button id="faq" disabled>Ask clinic hours</button>
+      </div>
+      <div id="transcript" aria-label="Transcript" aria-live="polite" role="log" tabindex="0"></div>
+      <p id="partial" aria-live="off"></p>
+      <form id="send">
+        <input id="utterance" aria-label="Type your utterance" maxlength="400" placeholder="Type an utterance…" disabled>
+        <button id="submit" class="primary" disabled>Send</button>
+        <button id="stop" type="button" disabled>Stop audio</button>
+      </form>
+    </section>
+    <aside class="card metrics" tabindex="0" aria-labelledby="timings-title">
+      <h2 id="timings-title">Turn timings</h2>
+      <p>p50/p95 in milliseconds. Only completed turns inform stage percentiles; stop ACKs are reported separately.</p>
+      <div id="outcomes"></div>
+      <div class="timing-table" tabindex="0" aria-label="Timing measurements" role="region">
+        <table>
+          <thead><tr><th>Stage</th><th>n</th><th>p50</th><th>p95</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <button id="export" disabled>Download timing JSON</button>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

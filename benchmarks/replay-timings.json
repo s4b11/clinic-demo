@@ -1,0 +1,205 @@
+{
+  "sample": "Paced replay of Sarvam-synthesized English and Hindi booking requests through live Sarvam STT, LLM and TTS; no browser playback measurement.",
+  "unit": "milliseconds",
+  "method": "nearest rank",
+  "languages": {
+    "en-IN": {
+      "outcomes": {
+        "complete": 3
+      },
+      "stages": {
+        "stt_tail": {
+          "n": 3,
+          "p50": 255.6,
+          "p95": 268.9
+        },
+        "llm_first": {
+          "n": 3,
+          "p50": 114.4,
+          "p95": 197.8
+        },
+        "llm_total": {
+          "n": 3,
+          "p50": 118.9,
+          "p95": 199.9
+        },
+        "booking_state": {
+          "n": 3,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "tts_first_pcm": {
+          "n": 3,
+          "p50": 378.9,
+          "p95": 414.1
+        },
+        "tts_first_mock": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "turn_to_first_reply": {
+          "n": 3,
+          "p50": 119.2,
+          "p95": 202.5
+        },
+        "vad_end_to_first_pcm": {
+          "n": 3,
+          "p50": 802.4,
+          "p95": 824.8
+        },
+        "typed_to_first_pcm": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "turns": [
+        {
+          "id": 1,
+          "source": "mic",
+          "mode": "sarvam",
+          "outcome": "complete",
+          "ms": {
+            "stt_tail": 255.6,
+            "llm_first": 197.79,
+            "llm_total": 199.86,
+            "booking_state": 0.01,
+            "tts_first_pcm": 366.59,
+            "turn_to_first_reply": 202.49,
+            "vad_end_to_first_pcm": 824.79
+          }
+        },
+        {
+          "id": 2,
+          "source": "mic",
+          "mode": "sarvam",
+          "outcome": "complete",
+          "ms": {
+            "stt_tail": 268.9,
+            "llm_first": 114.38,
+            "llm_total": 118.86,
+            "booking_state": 0.01,
+            "tts_first_pcm": 414.13,
+            "turn_to_first_reply": 119.24,
+            "vad_end_to_first_pcm": 802.36
+          }
+        },
+        {
+          "id": 3,
+          "source": "mic",
+          "mode": "sarvam",
+          "outcome": "complete",
+          "ms": {
+            "stt_tail": 140.65,
+            "llm_first": 110.89,
+            "llm_total": 113.6,
+            "booking_state": 0.01,
+            "tts_first_pcm": 378.93,
+            "turn_to_first_reply": 114.24,
+            "vad_end_to_first_pcm": 633.88
+          }
+        }
+      ]
+    },
+    "hi-IN": {
+      "outcomes": {
+        "complete": 3
+      },
+      "stages": {
+        "stt_tail": {
+          "n": 3,
+          "p50": 168.5,
+          "p95": 172.3
+        },
+        "llm_first": {
+          "n": 3,
+          "p50": 115.0,
+          "p95": 188.6
+        },
+        "llm_total": {
+          "n": 3,
+          "p50": 118.1,
+          "p95": 192.6
+        },
+        "booking_state": {
+          "n": 3,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "tts_first_pcm": {
+          "n": 3,
+          "p50": 372.1,
+          "p95": 398.1
+        },
+        "tts_first_mock": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        },
+        "turn_to_first_reply": {
+          "n": 3,
+          "p50": 118.4,
+          "p95": 193.4
+        },
+        "vad_end_to_first_pcm": {
+          "n": 3,
+          "p50": 662.8,
+          "p95": 760.1
+        },
+        "typed_to_first_pcm": {
+          "n": 0,
+          "p50": null,
+          "p95": null
+        }
+      },
+      "turns": [
+        {
+          "id": 1,
+          "source": "mic",
+          "mode": "sarvam",
+          "outcome": "complete",
+          "ms": {
+            "stt_tail": 168.49,
+            "llm_first": 188.55,
+            "llm_total": 192.58,
+            "booking_state": 0.01,
+            "tts_first_pcm": 398.11,
+            "turn_to_first_reply": 193.37,
+            "vad_end_to_first_pcm": 760.09
+          }
+        },
+        {
+          "id": 2,
+          "source": "mic",
+          "mode": "sarvam",
+          "outcome": "complete",
+          "ms": {
+            "stt_tail": 172.27,
+            "llm_first": 115.0,
+            "llm_total": 118.14,
+            "booking_state": 0.01,
+            "tts_first_pcm": 372.07,
+            "turn_to_first_reply": 118.41,
+            "vad_end_to_first_pcm": 662.82
+          }
+        },
+        {
+          "id": 3,
+          "source": "mic",
+          "mode": "sarvam",
+          "outcome": "complete",
+          "ms": {
+            "stt_tail": 100.23,
+            "llm_first": 107.57,
+            "llm_total": 111.08,
+            "booking_state": 0.01,
+            "tts_first_pcm": 372.14,
+            "turn_to_first_reply": 111.36,
+            "vad_end_to_first_pcm": 583.8
+          }
+        }
+      ]
+    }
+  }
+}
